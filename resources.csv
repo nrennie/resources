@@ -367,6 +367,7 @@ Data-science;,Videos & Podcasts,posit::conf(2025) recordings,https://www.youtube
 Data-viz;,Website,99 data viz rules and why it's OK to break them,https://www.addtwodigital.com/blog,Blog about data visualisation rules about why it's okay to break them.
 Data-viz;R;,Website,A ggplot2 Grammar Guide,https://evamaerey.github.io/ggplot2_grammar_guide/about,"A guide to orient you, a colleague, or a student to ggplot2 and extensions."
 Data-viz;,Website,Channel Brewer,https://ebertini.github.io/channel-brewer/,Tool for comparing different visual encodings of variables.
+Data-science;Teaching;,Website,CSV Compare by Key,https://spreadsheettoapp.ai/tools/csv-compare,"A free browser-local exercise for comparing two CSV snapshots by a unique identifier. The downloadable sample separates added, removed and modified records despite reordered rows and columns, preserves text identifiers and rejects duplicate keys."
 Data-viz;,Website,Data Feminism,https://direct.mit.edu/books/book/4660/Data-Feminism,"Book by Catherine D'Ignazio and Lauren F. Klein, describing a new way of thinking about data science and data ethics that is informed by the ideas of intersectional feminism."
 Data-viz;,Website,Data Visualization Style Guides,https://www.datavizstyleguide.com/,Resources designed to help you build data visualisation style guides.
 Data-viz;,Website,Data Viz Project,https://datavizproject.com/,"Library of data visualizations, with more than 160 different types of data visualizations presented, each with definitions, taxonomies, and examples."
