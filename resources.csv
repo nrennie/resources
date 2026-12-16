@@ -351,6 +351,7 @@ Data-viz;Python;,Software & Packages,Plotnine,https://plotnine.org/,Re-implement
 AI;,Software & Packages,Posit Assistant,https://assistant.posit.co/,Agentic harness for data science.
 Maps;,Software & Packages,QGIS,https://qgis.org/,"Free and open-source geographic information system (GIS) software that supports viewing, editing, printing, and analysis of geospatial data in a range of data formats."
 Data-viz;,Software & Packages,RAWGraphs,https://www.rawgraphs.io/,Low code
+Data-viz;,Software & Packages,Orkas,https://orkas.ai/use/data-analysis/?source=gh_nrennie_dataviz&lang=en,Low code for interactive charts from tables
 Data-viz;,Software & Packages,SveltePlot,https://svelteplot.dev/,
 Data-viz;,Software & Packages,Tableau,https://www.tableau.com/,Low code
 Data-viz;,Software & Packages,dbt Charts,https://dbtcharts.com/,"Charts built for Chat: a simple declarative YAML language to build better dashboards you can govern, using fewer tokens."
