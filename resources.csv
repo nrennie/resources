@@ -99,6 +99,7 @@ Data-science;,Data,Office for National Statistics,https://www.ons.gov.uk/,Offici
 Data-science;,Data,Office for National Statistics API,https://developer.ons.gov.uk/,API for official statistics related to the United Kingdom.
 Maps;,Data,Open Geography Portal,https://geoportal.statistics.gov.uk/,"Geographic data for the United Kingdom, including shapefiles and geojson downloads."
 Data-science;,Data,Open Innovations,https://open-innovations.org/data/,
+Data-science;,Data,PopulationClock,https://populationclock.org/data/,"Country population estimates and projections for 1950 to 2100 in CSV and JSON, derived from UN World Population Prospects 2024."
 Data-science;R;,Data,Rdatasets,https://vincentarelbundock.github.io/Rdatasets/articles/data.html,Datasets that are available through R packages.
 Data-science;,Data,Statistics Canada,https://www150.statcan.gc.ca/n1/en/type/data,"Data from Statistics Canada, including economic, social and census data."
 Data-science;Teaching;,Data,Teaching of Statistics in the Health Sciences,https://causeweb.org/tshs/,Datasets that are useful for teaching statistics in health disciplines.
